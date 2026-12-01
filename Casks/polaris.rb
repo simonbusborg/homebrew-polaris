@@ -1,6 +1,6 @@
 cask "polaris" do
-  version "3.3.0"
-  sha256 "bed7f43fd4015f080904e32fe71255a1c8c2b48e2c8b9ab317d8b5a54df8dd7e"
+  version "3.3.1"
+  sha256 "b82ca295361f6bbb7036004e0eedf90fdbb7e4299ed40307641dfc2f3c2ae679"
 
   url "https://github.com/simonbusborg/polaris/releases/download/v#{version}/Polaris.dmg"
   name "Polaris"
